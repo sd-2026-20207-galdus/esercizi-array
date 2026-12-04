@@ -24,3 +24,26 @@
 
 }
 
+{
+  console.log("esercizio 3")
+
+  const prezziBanane = [18, 25, 57, 83,]
+
+  function sommaPrezzi(prezzo) {
+    return prezzo.reduce((acc, curr) => acc + curr, 0)
+  }
+
+  console.log(sommaPrezzi(prezziBanane))
+}
+
+{
+  console.log("esercizio 4")
+
+  const frutta = ["mela", "banana", "arancia", "pesca", "uva", "fragola"];
+
+  const odioLaBanana = frutta.splice(1, 1)
+
+  console.log(odioLaBanana)
+  console.log(frutta)
+
+}
